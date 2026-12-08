@@ -1,26 +1,26 @@
 {
-  "captured_utc": "2026-12-08 08:57:26",
+  "captured_utc": "2026-12-08 09:03:56",
   "search": {
-    "unix_time": 1796720246.0362263,
+    "unix_time": 1796720636.231836,
     "t3_reported_rows": 6769011,
     "t3_complete_footers": 64,
     "t3_candidate_shards": [],
     "t3_total": 6769011,
-    "t2_exhausted_unique": 164616,
+    "t2_exhausted_unique": 185005,
     "t2_budget_records": 0,
     "t2_candidate_ids": [],
     "t2_total": 1142922,
-    "t2_closed_chunks": 203,
+    "t2_closed_chunks": 233,
     "t2_started_unclosed_chunks": 16
   },
   "gpu": {
-    "verified_cases": 66048,
-    "verified_chunks": 86,
+    "verified_cases": 74496,
+    "verified_chunks": 97,
     "total_cases": 1142922,
-    "leaves": 65529804,
-    "cuts": 4684889,
+    "leaves": 82811920,
+    "cuts": 5517622,
     "errors": {},
-    "wall_s": 1762.1854178590002
+    "wall_s": 2150.57336956996
   },
   "witness_present": false,
   "strict_audit_present": false,
