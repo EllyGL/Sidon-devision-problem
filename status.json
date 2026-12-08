@@ -1,0 +1,30 @@
+{
+  "captured_utc": "2026-12-08 08:57:26",
+  "search": {
+    "unix_time": 1796720246.0362263,
+    "t3_reported_rows": 6769011,
+    "t3_complete_footers": 64,
+    "t3_candidate_shards": [],
+    "t3_total": 6769011,
+    "t2_exhausted_unique": 164616,
+    "t2_budget_records": 0,
+    "t2_candidate_ids": [],
+    "t2_total": 1142922,
+    "t2_closed_chunks": 203,
+    "t2_started_unclosed_chunks": 16
+  },
+  "gpu": {
+    "verified_cases": 66048,
+    "verified_chunks": 86,
+    "total_cases": 1142922,
+    "leaves": 65529804,
+    "cuts": 4684889,
+    "errors": {},
+    "wall_s": 1762.1854178590002
+  },
+  "witness_present": false,
+  "strict_audit_present": false,
+  "all_gpu_verified": false,
+  "three_sidecar_complete": true,
+  "claim": "Telemetry only; neither an unanalyzed candidate nor a partial negative is a global conclusion."
+}
