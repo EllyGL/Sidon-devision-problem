@@ -2,7 +2,7 @@
 
 [项目看板](https://github.com/users/EllyGL/projects/8) · [最新运行记录 / Issue #6](https://github.com/EllyGL/Sidon-devision-problem/issues/6) · [云端实时快照分支](https://github.com/EllyGL/Sidon-devision-problem/tree/cloud-progress) · [阶段数据和校验和](https://github.com/EllyGL/Sidon-devision-problem/releases/tag/epyc-h20-checkpoint-20261208) · [接手手册](HANDOFF.md)
 
-**截至这个归档，未找到 82 点见证，也没有全局不可分证明。** 要判断云机现在跑到哪里，请查 `cloud-progress` 分支最新提交时间和 `status.json`；不要把本页数字当实时计数。
+**最终状态：在 `t2-908-3165` 发现并独立验证了 [82 点八色见证](results/README.md)。因此 `SR(8) ≥ 83`。** 下表是发现以前打包的阶段性历史记录，而非当前结论；`cloud-progress` 是带 UTC 时间戳的云机观测。
 
 |工作|状态|证据|
 |---|---|---|

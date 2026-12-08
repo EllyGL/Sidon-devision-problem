@@ -1,6 +1,6 @@
 # 能否把 1–82 分成八个 Sidon 集？
 
-**当前没有 82 点见证，也没有全局不可分结论。** 每组的所有无序和（包括相同加数的和）必须互异。见证可直接核验；要给出否定结论，必须覆盖所有可能的组大小并验算证书。
+**已找到并独立核验：1–82 可以分成八个 Sidon 集，故 `SR(8) ≥ 83`。** [八组完整分拆和两条复核命令](results/README.md) · [JSON 见证](results/witness82.json)。组大小为 `11² 10⁶`，包含双倍项的 462 个数对全部通过，无组内重和。以下进度和旧轮次保留为发现过程记录。
 
 - **接手**：[给下一位 agent 的交接手册](HANDOFF.md) · [带时间戳的搜索及独立核验进度](PROGRESS.md) · [GitHub Project](https://github.com/users/EllyGL/projects/8) · [主搜进度 Issue](https://github.com/EllyGL/Sidon-devision-problem/issues/6)
 - **结果与证据**：[大类排除](r2/four/README.md) · [五个 81 点代表与 80 个扩展反例](r3/recover81/representatives81.json) · [三大类型 64 片审计](r3/three/full-audit.txt) · [最后一种大小型的精确搜索与证书](r3/twoedge/README.md) · [下载大型目录、全部原始日志和证书快照](https://github.com/EllyGL/Sidon-devision-problem/releases)

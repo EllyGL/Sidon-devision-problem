@@ -1,0 +1,48 @@
+{
+  "valid": true,
+  "covered": 82,
+  "total_unordered_pairs": 462,
+  "groups": [
+    {
+      "size": 11,
+      "distinct_unordered_sums": 66,
+      "distinct_positive_differences": 55
+    },
+    {
+      "size": 11,
+      "distinct_unordered_sums": 66,
+      "distinct_positive_differences": 55
+    },
+    {
+      "size": 10,
+      "distinct_unordered_sums": 55,
+      "distinct_positive_differences": 45
+    },
+    {
+      "size": 10,
+      "distinct_unordered_sums": 55,
+      "distinct_positive_differences": 45
+    },
+    {
+      "size": 10,
+      "distinct_unordered_sums": 55,
+      "distinct_positive_differences": 45
+    },
+    {
+      "size": 10,
+      "distinct_unordered_sums": 55,
+      "distinct_positive_differences": 45
+    },
+    {
+      "size": 10,
+      "distinct_unordered_sums": 55,
+      "distinct_positive_differences": 45
+    },
+    {
+      "size": 10,
+      "distinct_unordered_sums": 55,
+      "distinct_positive_differences": 45
+    }
+  ],
+  "sha256": "507ff64ea076e6182014b6f83f4b96e5b5584d3f188170b2c18413455a245ffc"
+}
