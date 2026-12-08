@@ -1,0 +1,29 @@
+name: Mirror cloud counters to the project issue
+on:
+  push:
+    branches: [cloud-progress]
+    paths: ['status.json']
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: sidon-progress-issue
+  cancel-in-progress: false
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Update status comment on the board's search issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: python
+        run: |
+          import os, json, urllib.request, base64
+          base='https://api.github.com/repos/'+os.environ['GITHUB_REPOSITORY']; headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json','Content-Type':'application/json'}
+          def api(path,method='GET',data=None):
+              req=urllib.request.Request(base+path,headers=headers,method=method,data=None if data is None else json.dumps(data).encode()); return json.load(urllib.request.urlopen(req,timeout=20))
+          d=json.loads(base64.b64decode(api('/contents/status.json?ref=cloud-progress')['content']));g=d.get('gpu',{});n=d['search'];stamp=d['captured_utc'];marker='<!-- sidon82-cloud-mirror -->'
+          body=f"{marker}\n**云机进度 · {stamp} UTC**\n\nCPU 已穷尽 **{n['t2_exhausted_unique']:,} / {n['t2_total']:,}**；独立证书已核验 **{g.get('verified_cases',0):,}**。预算记录：{n['t2_budget_records']}。三大类型主搜：{n['t3_reported_rows']:,} / {n['t3_total']:,}。\n\n候选标记：`{d['witness_present']}`；最终清单：`{d['strict_audit_present']}`；GPU 完整标记：`{d['all_gpu_verified']}`。这些是运行计数，不是最终数学结论。 [原始快照](https://github.com/{os.environ['GITHUB_REPOSITORY']}/blob/cloud-progress/status.json)。"
+          existing=[x for x in api('/issues/6/comments?per_page=100') if marker in (x['body'] or '') and x['user']['login']=='github-actions[bot]'];api('/issues/comments/'+str(existing[0]['id']),'PATCH',{'body':body}) if existing else api('/issues/6/comments','POST',{'body':body})
