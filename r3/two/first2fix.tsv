@@ -1,0 +1,2 @@
+id	status	root_tens	nodes	compares	index_tests	wall_s	tail_checks	zero_support	dense_words	nodes_by_depth	prezero	compares_by_depth	bitmap_words_by_depth
+t2-1204-7097	exhausted	98477	2570859	10801080	342246	12.103285	0	473531	276967857	1,6266,2512844,36711,15037,0	17105373	0,0,10394965,406115,0,0	9643374,267324483,0,0,0,0

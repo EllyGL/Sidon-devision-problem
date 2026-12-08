@@ -1,0 +1,8 @@
+manifest_sha256=056e6ed7a619f9006c773ba451bf355f5c5b02bd0242771c1ded8f12b7c72a2c output=three-5-new-witness.json seconds=100.000000 work_limit=6000000000 cover_node_limit=1800000 row_limit=1800000 clr=4.0.30319.42000
+case=51827118525c237500c52c1ad6fd91d2c9f3ff5a3d6f9ddd1263898c0314d8a8 free=29 fixed=5 status=exhausted rows=10:24 enum_nodes=172987 cover_nodes=25 enum_s=0.010820 cover_s=0.007485 wall_s=0.039899 work=173060
+case=005f3a916df8991f448b36dfcb678eaba8faa78a857428d48eb6e5e47ac5ad2c free=29 fixed=5 status=exhausted rows=10:13 enum_nodes=187516 cover_nodes=14 enum_s=0.010233 cover_s=0.000008 wall_s=0.050205 work=360616
+case=6515503b37a84d2da2379fd299dc4797ddae881d75a2db65f8eee81d61827d4b free=29 fixed=5 status=exhausted rows=10:18 enum_nodes=191859 cover_nodes=19 enum_s=0.010500 cover_s=0.000020 wall_s=0.060775 work=552530
+case=ace934aa9826eae1ed27a8e4b4ef5bbeb5cf53171a30f97ea2a7eab9bca3c1ec free=29 fixed=5 status=exhausted rows=10:34 enum_nodes=202540 cover_nodes=35 enum_s=0.012576 cover_s=0.000019 wall_s=0.073426 work=755173
+case=e42d53a5c9afdececa381dd2838733a009e231ccae6e0801c061535be49290ff free=29 fixed=5 status=exhausted rows=10:45 enum_nodes=197580 cover_nodes=46 enum_s=0.010273 cover_s=0.000362 wall_s=0.084157 work=952889
+case=44d011a828ca7a680ce02b4b781cb38fca092a83fc66aae450e8f5a130617046 free=29 fixed=5 status=exhausted rows=10:89 enum_nodes=175641 cover_nodes=90 enum_s=0.009916 cover_s=0.000031 wall_s=0.094294 work=1128798
+result=manifest_done tried=6 exhausted=6 capped=0 wall_s=0.094401 cpu_s=0.125000 peak_bytes=18313216 work=1128798

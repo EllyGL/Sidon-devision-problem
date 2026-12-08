@@ -1,0 +1,8 @@
+N=82: 8214 Sidon 11-sets (67.1s)
+families of 4 disjoint 11-sets: 516227; of 5: 10
+  500/516227 families, nodes=25620, 99s
+  1000/516227 families, nodes=52004, 123s
+  1500/516227 families, nodes=82632, 149s
+  2000/516227 families, nodes=107384, 173s
+  2500/516227 families, nodes=143662, 199s
+DONE N=82 T=4 maxRest=10: 2582 families checked, 0 completable, nodes=156864, 204.0s

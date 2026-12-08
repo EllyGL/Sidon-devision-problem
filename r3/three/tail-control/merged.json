@@ -1,0 +1,20 @@
+{
+  "absolute": {
+    "occurrences": 67,
+    "distinct": 67,
+    "max_multiplicity": 1,
+    "digest_sha256": "902d1d382b4b39c445e0dd1ab94d0d72f9e8a60698c8e2fc69bb27bead546eea",
+    "multiplicity_hist": {
+      "1": 67
+    }
+  },
+  "normalized": {
+    "occurrences": 67,
+    "distinct": 67,
+    "max_multiplicity": 1,
+    "digest_sha256": "37d4cfffd3707fbb57aae4adbddecc46c0bf86481e02540b3b38102da200820c",
+    "multiplicity_hist": {
+      "1": 67
+    }
+  }
+}

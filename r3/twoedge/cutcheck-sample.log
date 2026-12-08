@@ -1,0 +1,9 @@
+t2-1204-7097 verified 38 cuts independent_nodes=18803 leaves=0
+t2-2054-5709 verified 114 cuts independent_nodes=441188 leaves=675
+t2-393-5363 verified 73 cuts independent_nodes=112964 leaves=32
+t2-870-1076 verified 98 cuts independent_nodes=200914 leaves=138
+t2-1488-5631 verified 50 cuts independent_nodes=114425 leaves=84
+t2-4754-5801 verified 248 cuts independent_nodes=7533245 leaves=34349
+t2-323-3077 verified 32 cuts independent_nodes=15279 leaves=2
+t2-1472-1810 verified 235 cuts independent_nodes=4347283 leaves=17092
+CHECKED cases=8 cuts=888 independent_nodes=12784101 leaves=52372 seconds=10.7929

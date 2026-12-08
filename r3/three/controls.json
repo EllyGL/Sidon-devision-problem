@@ -1,0 +1,19 @@
+{
+  "r82_sha256": "370fd3c479e8c335b486e4b8d6c6ec075549cf1a6e3f3c0ee5b5b7d17f699ad3",
+  "edge_counts": {
+    "3": 4,
+    "4": 120,
+    "5": 1562,
+    "6": 5068,
+    "7": 1456,
+    "8": 4
+  },
+  "three_max_free_edges": 19,
+  "audit_sha256": {
+    "three.cpp": "835eea18169fb501c4ee7abd25fa327478713458a9a9876778bfd3fc1fe947b8",
+    "wide3-local.tsv": "d913155f36fc7e63f12b944b16f305720fc2455f7cda815f4b660101e2608cfa",
+    "wide3-csharp.tsv": "9484895b2cb8ea77cde7e49a77109eca4c688e5104872e703aa620a2bfcd1d2b",
+    "wide3-csharp-tails.tsv": "30dc126fc9fed6372b1080c4ec987be9704b9ef4960b608a7ff7373a7c3f72fa",
+    "census-local.tsv": "451862f361ed125c2157742e69ce68718eec0c6ba14d9ed3a184e765ee4f7236"
+  }
+}

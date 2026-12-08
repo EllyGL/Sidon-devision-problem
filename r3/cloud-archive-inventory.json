@@ -1,0 +1,26 @@
+{
+  "snapshot_unix": 1796719761,
+  "two_exhausted_in_archive": 139776,
+  "gpu_verified_in_archive": 46848,
+  "scope": "closed chunks only; later results remain on instance",
+  "files": [
+    {
+      "asset": "snap-20261208-a-two-completed.tgz",
+      "files": 1092,
+      "bytes": 335348630,
+      "sha256": "95c6c887857c1dd91b818739207c0d25439259939c05a8870c131c47d442b842"
+    },
+    {
+      "asset": "snap-20261208-a-gpu-verified.tgz",
+      "files": 305,
+      "bytes": 101009053,
+      "sha256": "469cca2230d90c3fecf9b63c767796cc50495461754bcec763006da904ef1ad2"
+    },
+    {
+      "asset": "snap-20261208-a-three-sidecar.tgz",
+      "files": 449,
+      "bytes": 82432675,
+      "sha256": "a4f766229134edb70084982cd24d23fa049eb614ef5e6ece95e5f488d37e4094"
+    }
+  ]
+}

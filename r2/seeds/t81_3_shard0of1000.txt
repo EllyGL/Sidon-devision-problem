@@ -1,0 +1,4 @@
+N=81: 4030 Sidon 11-sets (53.0s)
+families of 3 disjoint 11-sets: 1242730; of 4: n/a
+  500/1242730 families, nodes=33016306, 381s
+  1000/1242730 families, nodes=74092698, 725s

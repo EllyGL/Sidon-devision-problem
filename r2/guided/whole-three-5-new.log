@@ -1,0 +1,13 @@
+manifest_sha256=55bee4f2c7c1620809ccb2d139011e9abffeac826c511cea5cf57c10dfe6912a output=whole-three-5-new-witness.json seconds=100.000000 work_limit=6000000000 cover_node_limit=1800000 row_limit=1800000 clr=4.0.30319.42000
+case=4505eba066863a005f5c57f8fa8f4a770ea1e83e163adf34ac792f4b1d0c87aa free=29 fixed=5 status=exhausted rows=10:2 enum_nodes=157012 cover_nodes=3 enum_s=0.010722 cover_s=0.008104 wall_s=0.040503 work=157019
+case=34bd4252eda6da1cc5d7ccfb5cd6de2834e8df60e03550c0f3e2ea7316fbb11a free=29 fixed=5 status=exhausted rows=10:45 enum_nodes=181132 cover_nodes=46 enum_s=0.010396 cover_s=0.000021 wall_s=0.051013 work=338287
+case=09ce2d8192f2d93c0cb785498ca12b8642d36b8fcf6ac245ef91b5641e37ab8e free=29 fixed=5 status=exhausted rows=10:1 enum_nodes=131657 cover_nodes=0 enum_s=0.006857 cover_s=0.000011 wall_s=0.057929 work=469944
+case=5575278225a605725eba868c4310df232ef83a50cf5ae00fdbd79f636a185afd free=29 fixed=5 status=exhausted rows=10:1 enum_nodes=126808 cover_nodes=0 enum_s=0.006706 cover_s=0.000017 wall_s=0.064713 work=596752
+case=2da81f9827d8927269a319394a814ef7ca9aacd9ed367f8245504fef28f08eab free=29 fixed=5 status=exhausted rows= enum_nodes=152901 cover_nodes=0 enum_s=0.008945 cover_s=0.000008 wall_s=0.074250 work=749653
+case=3ed9817684d06020293d16b6922019c6689b1e12afb1841342887579d4a27b1d free=29 fixed=5 status=exhausted rows=10:6 enum_nodes=149721 cover_nodes=7 enum_s=0.009045 cover_s=0.000014 wall_s=0.083374 work=899393
+case=278bd7411a9d5421f601f1dc6f314398d0ce5d2c1c3566479beebd0eda65057a free=29 fixed=5 status=exhausted rows=10:6 enum_nodes=145174 cover_nodes=7 enum_s=0.007814 cover_s=0.000007 wall_s=0.091247 work=1044586
+case=07d307f70f7da55678e6ff793dba2a6ca582db6e1f289d9fe32d32db770b2059 free=29 fixed=5 status=exhausted rows=10:12 enum_nodes=173321 cover_nodes=13 enum_s=0.009386 cover_s=0.000013 wall_s=0.100697 work=1217944
+case=04bf94100b3e95746124383fb76672a5826eff88e8b634410f177f970050c158 free=29 fixed=5 status=exhausted rows=10:24 enum_nodes=197812 cover_nodes=25 enum_s=0.011289 cover_s=0.000008 wall_s=0.112105 work=1415829
+case=44afb00430c92ead2678add525ed2911d6e63d95e6206bc66f4f6cfc83270ff5 free=29 fixed=5 status=exhausted rows=10:14 enum_nodes=165927 cover_nodes=15 enum_s=0.014126 cover_s=0.000012 wall_s=0.126320 work=1581799
+case=db2340ddd5e89a78e59f4be525fb7485bbcd4cf2a769b338cc9a89d07bd38107 free=29 fixed=5 status=exhausted rows=10:3 enum_nodes=121628 cover_nodes=4 enum_s=0.007121 cover_s=0.000005 wall_s=0.133515 work=1703437
+result=manifest_done tried=11 exhausted=11 capped=0 wall_s=0.133681 cpu_s=0.187500 peak_bytes=18374656 work=1703437

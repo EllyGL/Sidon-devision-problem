@@ -1,0 +1,96 @@
+{
+  "n": 82,
+  "k": 8,
+  "status": "UNKNOWN_CONFLICT_LIMIT",
+  "solver": "CaDiCaL 1.9.5 (Cadical195)",
+  "python_sat_version": "1.9.dev26",
+  "native_module_sha256": "8818a6d8df1e4812a46fe77f1fcaad9e720f332635eabf0e56f439bbdb14c886",
+  "python": "3.11.7 | packaged by Anaconda, Inc. | (main, Dec 15 2023, 18:05:47) [MSC v.1916 64 bit (AMD64)]",
+  "executable": "C:\\ProgramData\\anaconda3\\python.exe",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "machine": "AMD64",
+  "cpu": "Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",
+  "logical_cpu": 6,
+  "psutil_version": "5.9.0",
+  "worker_affinity": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "affinity_pinned": false,
+  "worker_threads_at_start": 4,
+  "os_thread_cpu_at_start": [
+    {
+      "id": 10932,
+      "user_time": 0.078125,
+      "system_time": 0.125
+    },
+    {
+      "id": 8448,
+      "user_time": 0.0,
+      "system_time": 0.0
+    },
+    {
+      "id": 14096,
+      "user_time": 0.0,
+      "system_time": 0.0
+    },
+    {
+      "id": 13760,
+      "user_time": 0.0,
+      "system_time": 0.0
+    }
+  ],
+  "solver_threads": 1,
+  "seed": 8208,
+  "conflict_limit": 300000,
+  "wall_limit_s": 420,
+  "proof_enabled": false,
+  "cnf_variables": 656,
+  "cnf_clauses": 363186,
+  "collision_pairs": 45100,
+  "score_hints": false,
+  "fixed_colors": false,
+  "input": "n,k only",
+  "solver_options": {
+    "seed": 8208
+  },
+  "time_begin_utc": "2026-12-08T06:20:32.763292+00:00",
+  "encode_load_s": 1.0425315000002229,
+  "dimacs_sha256": "c217d756e02ffac3c00b2833da73eae367da3fa7c3551b7205abf33f7fdb5681",
+  "solve_wall_s": 19.619998600000145,
+  "solve_cpu_s": 18.78125,
+  "solver_counters": {
+    "restarts": 1663,
+    "conflicts": 300002,
+    "decisions": 373777,
+    "propagations": 15856023
+  },
+  "time_solve_end_utc": "2026-12-08T06:20:53.427309+00:00",
+  "os_thread_cpu_at_end": [
+    {
+      "id": 10932,
+      "user_time": 19.46875,
+      "system_time": 0.515625
+    },
+    {
+      "id": 8448,
+      "user_time": 0.0,
+      "system_time": 0.0
+    },
+    {
+      "id": 14096,
+      "user_time": 0.0,
+      "system_time": 0.0
+    },
+    {
+      "id": 13760,
+      "user_time": 0.0,
+      "system_time": 0.0
+    }
+  ],
+  "peak_worker_bytes": 105451520
+}

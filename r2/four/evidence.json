@@ -1,0 +1,31 @@
+{
+  "canonical_quads": 258227,
+  "self_mirror_quads": 227,
+  "canonical_pairs": 238298,
+  "all_pairs": 475748,
+  "distinct_18_residuals": 475520,
+  "primary_distinct": 238191,
+  "exact_multisets_match": true,
+  "archives": {
+    "quads82": {
+      "bytes": 4131632,
+      "sha256_raw": "aa421d4db3f16f8f8d0ac12bde599310b89be72eebeb2aea72cf13690094136d",
+      "gzip_bytes": 1197357
+    },
+    "ledger82": {
+      "bytes": 3098724,
+      "sha256_raw": "e7a7397c5f45671b97c70155b7b7696c54905257b32be97732e49d2bab474621",
+      "gzip_bytes": 434709
+    },
+    "residuals82": {
+      "bytes": 5706240,
+      "sha256_raw": "d7a21c254ce79aa4846012ecfeef4e1ff4139217306aac1a0cde960ab1b3494f",
+      "gzip_bytes": 2800355
+    },
+    "rulers82": {
+      "bytes": 98568,
+      "sha256_raw": "370fd3c479e8c335b486e4b8d6c6ec075549cf1a6e3f3c0ee5b5b7d17f699ad3",
+      "gzip_bytes": 47775
+    }
+  }
+}

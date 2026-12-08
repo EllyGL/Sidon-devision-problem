@@ -1,0 +1,22 @@
+{
+  "source": "sidon82\\r3\\three\\wide3-local.tsv",
+  "source_header": "# three-v1 endpoint=0 shard=0/1 mode=sidon82/r2/global/wide3.tsv",
+  "normalized_sha256": "b040550fd208a40dae8a796483c6565fb506c65d35b3fe041137f6f759568054",
+  "cases": 192,
+  "nonzero_cases": 11,
+  "tail_occurrences": 67,
+  "distinct_absolute_tails": 67,
+  "absolute_multiplicity_sha256": "902d1d382b4b39c445e0dd1ab94d0d72f9e8a60698c8e2fc69bb27bead546eea",
+  "distinct_shapes": 67,
+  "tail_with_endpoint": 0,
+  "contains_three_term_AP": 67,
+  "gap_filter_first_t": {
+    "1": 26,
+    "2": 32,
+    "3": 4,
+    "4": 3,
+    "5": 2
+  },
+  "independent_multisets": true,
+  "canonical_multiset_sha256": "ad50745f26e2cbf80e946199101dfd12d54bbcd2b1114a435c2592341b4d8b54"
+}

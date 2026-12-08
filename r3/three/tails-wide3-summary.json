@@ -1,0 +1,11 @@
+{
+  "source": "sidon82\\r3\\three\\wide3-local.tsv",
+  "cases": 192,
+  "nonzero_cases": 11,
+  "tail_occurrences": 67,
+  "distinct_shapes": 67,
+  "tail_with_endpoint": 0,
+  "contains_three_term_AP": 67,
+  "independent_multisets": true,
+  "canonical_multiset_sha256": "ad50745f26e2cbf80e946199101dfd12d54bbcd2b1114a435c2592341b4d8b54"
+}

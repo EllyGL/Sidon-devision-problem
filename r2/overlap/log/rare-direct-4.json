@@ -1,0 +1,84 @@
+{
+  "generator_s": 4.492790000000241,
+  "labels": 8,
+  "rows": [
+    8374,
+    39175,
+    29779,
+    10503,
+    30430,
+    8574,
+    114726,
+    95684
+  ],
+  "python": "3.11.7 | packaged by Anaconda, Inc. | (main, Dec 15 2023, 18:05:47) [MSC v.1916 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "command": [
+    "C:\\ProgramData\\anaconda3\\python.exe",
+    "r2/overlap/rare.py",
+    "--radius",
+    "4",
+    "--seconds-per-type",
+    "50",
+    "--cap-per-type",
+    "250000",
+    "--out",
+    "r2/overlap/log/rare-direct-4.json"
+  ],
+  "cases": [
+    {
+      "status": "exhausted",
+      "pattern": [
+        11,
+        11,
+        11,
+        11,
+        10,
+        10,
+        9,
+        9
+      ],
+      "nodes": 43,
+      "large_families_visited": 0,
+      "solution": null,
+      "wall_s": 0.06398999999964872
+    },
+    {
+      "status": "exhausted",
+      "pattern": [
+        11,
+        11,
+        11,
+        10,
+        10,
+        10,
+        10,
+        9
+      ],
+      "nodes": 614,
+      "large_families_visited": 2,
+      "solution": null,
+      "wall_s": 0.17202180000003864
+    },
+    {
+      "status": "exhausted",
+      "pattern": [
+        11,
+        11,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "nodes": 13772,
+      "large_families_visited": 33,
+      "solution": null,
+      "wall_s": 0.927059200000258
+    }
+  ],
+  "peak_MiB": 46.49609375,
+  "wall_s": 5.756540400000631,
+  "cpu_s": 5.640625
+}

@@ -1,0 +1,285 @@
+{
+  "algorithm_version": "sr-repair-1.0",
+  "seed_file_sha256": "00a1673e1c111189083f6da2dd0e3aaec419458bd2e763fda937afcd60dfbfdd",
+  "solver_source_sha256": "630377184cbccf18ac34f0ca4b812fdc0fe69c3c4907e60b2703a77e2e111b1b",
+  "binary_sha256": "7c53b263f4a0443ef025d7df0e08294be7e2d77f2ba1a5d482bc271b91c6dce4",
+  "checker_sha256": "49eb02fa33903fe5fc7f6f2f526b5b7899050baf9b69bfbaae296abeb16aaa94",
+  "runs": [
+    {
+      "name": "toy-tabu",
+      "header": "version=sr-repair-1.0 mode=tabu target=7 k=2 seed=111 step_cap=20000 wall_cap_s=3 input=.\\toy6.json output_prefix=toy-tabu clr=4.0.30319.42000 os=Microsoft Windows NT 6.2.9200.0 is64=True utc=2026-12-08T06:19:34.1918614Z",
+      "reflected": false,
+      "initial_scores_by_color": [
+        1,
+        2
+      ],
+      "sha256_of_candidate": "81dceff537847b5766023442262c2b4fcb4103a4f1e76b46d2a2f7682cce2d2a",
+      "result": {
+        "mode": "tabu",
+        "steps": 3,
+        "best_collision_pairs": 0,
+        "best_at": 3,
+        "best_old_hamming": 2,
+        "max_old_hamming": 2,
+        "changed_distinct_old": "2/6",
+        "evaluations": 10,
+        "committed_point_changes": 3,
+        "single_moves": 3,
+        "double_moves": 0,
+        "kick_changes": 0,
+        "restarts": 0,
+        "min_holes_seen": -1,
+        "max_holes_seen": 0,
+        "one_hole_states": 0,
+        "max_eject": 0,
+        "wall_seconds": 0.0094,
+        "cpu_seconds": 0.0469,
+        "peak_working_set_bytes": 17084416,
+        "utc": "2026-12-08T06:19:34.2118597Z"
+      },
+      "independent_check": {
+        "valid": true,
+        "n": 7,
+        "k": 2,
+        "sizes": [
+          3,
+          4
+        ],
+        "pair_counts": [
+          6,
+          10
+        ],
+        "issues": [],
+        "collision_count": 0,
+        "collisions": []
+      }
+    },
+    {
+      "name": "toy-eject",
+      "header": "version=sr-repair-1.0 mode=eject target=7 k=2 seed=222 step_cap=20000 wall_cap_s=3 input=.\\toy6.json output_prefix=toy-eject clr=4.0.30319.42000 os=Microsoft Windows NT 6.2.9200.0 is64=True utc=2026-12-08T06:19:34.3018335Z",
+      "reflected": false,
+      "initial_scores_by_color": [
+        1,
+        2
+      ],
+      "sha256_of_candidate": "751e6e626c1d65423b8c5e7ccd78452226995e0863c1df315b39115e90503028",
+      "result": {
+        "mode": "eject",
+        "steps": 3,
+        "best_collision_pairs": 0,
+        "best_at": 3,
+        "best_old_hamming": 2,
+        "max_old_hamming": 2,
+        "changed_distinct_old": "2/6",
+        "evaluations": 8,
+        "committed_point_changes": 4,
+        "single_moves": 2,
+        "double_moves": 0,
+        "kick_changes": 0,
+        "restarts": 0,
+        "min_holes_seen": 1,
+        "max_holes_seen": 1,
+        "one_hole_states": 3,
+        "max_eject": 1,
+        "wall_seconds": 0.0111,
+        "cpu_seconds": 0.0625,
+        "peak_working_set_bytes": 17448960,
+        "utc": "2026-12-08T06:19:34.3118329Z"
+      },
+      "independent_check": {
+        "valid": true,
+        "n": 7,
+        "k": 2,
+        "sizes": [
+          4,
+          3
+        ],
+        "pair_counts": [
+          10,
+          6
+        ],
+        "issues": [],
+        "collision_count": 0,
+        "collisions": []
+      }
+    },
+    {
+      "name": "direct-tabu",
+      "header": "version=sr-repair-1.0 mode=tabu target=82 k=8 seed=820081 step_cap=2147483000 wall_cap_s=360 input=..\\sources\\paper81.json output_prefix=direct-tabu clr=4.0.30319.42000 os=Microsoft Windows NT 6.2.9200.0 is64=True utc=2026-12-08T06:19:45.4930536Z",
+      "reflected": false,
+      "initial_scores_by_color": [
+        4,
+        3,
+        3,
+        4,
+        3,
+        4,
+        3,
+        2
+      ],
+      "sha256_of_candidate": "5c35b386985ae1549048923ecce3e934c0333e86585dd3e43b4632ab83535e5e",
+      "result": {
+        "mode": "tabu",
+        "steps": 19617024,
+        "best_collision_pairs": 2,
+        "best_at": 0,
+        "best_old_hamming": 0,
+        "max_old_hamming": 80,
+        "changed_distinct_old": "81/81",
+        "evaluations": 3768147502,
+        "committed_point_changes": 22577707,
+        "single_moves": 16969063,
+        "double_moves": 2647961,
+        "kick_changes": 312722,
+        "restarts": 89565,
+        "min_holes_seen": -1,
+        "max_holes_seen": 0,
+        "one_hole_states": 0,
+        "max_eject": 0,
+        "wall_seconds": 360.0043,
+        "cpu_seconds": 338.7344,
+        "peak_working_set_bytes": 17137664,
+        "utc": "2026-12-08T06:25:45.4974752Z"
+      },
+      "independent_check": {
+        "valid": false,
+        "n": 82,
+        "k": 8,
+        "sizes": [
+          11,
+          10,
+          10,
+          11,
+          10,
+          11,
+          9,
+          10
+        ],
+        "pair_counts": [
+          66,
+          55,
+          55,
+          66,
+          55,
+          66,
+          45,
+          55
+        ],
+        "issues": [],
+        "collision_count": 2,
+        "collisions": [
+          {
+            "group": 8,
+            "sum": 104,
+            "pairs": [
+              [
+                22,
+                82
+              ],
+              [
+                40,
+                64
+              ]
+            ]
+          },
+          {
+            "group": 8,
+            "sum": 118,
+            "pairs": [
+              [
+                36,
+                82
+              ],
+              [
+                56,
+                62
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "reflected-eject",
+      "header": "version=sr-repair-1.0 mode=eject target=82 k=8 seed=819782 step_cap=2147483000 wall_cap_s=360 input=..\\sources\\paper81.json output_prefix=reflected-eject clr=4.0.30319.42000 os=Microsoft Windows NT 6.2.9200.0 is64=True utc=2026-12-08T06:19:45.5430541Z",
+      "reflected": true,
+      "initial_scores_by_color": [
+        4,
+        3,
+        3,
+        3,
+        3,
+        4,
+        2,
+        1
+      ],
+      "sha256_of_candidate": "adadab410c618cc7f38d9caef7a69d685593230fcd937e7aac006cef768a3030",
+      "result": {
+        "mode": "eject",
+        "steps": 39223040,
+        "best_collision_pairs": 1,
+        "best_at": 0,
+        "best_old_hamming": 0,
+        "max_old_hamming": 81,
+        "changed_distinct_old": "81/81",
+        "evaluations": 1671222471,
+        "committed_point_changes": 78498626,
+        "single_moves": 35977192,
+        "double_moves": 1657785,
+        "kick_changes": 34865,
+        "restarts": 15101,
+        "min_holes_seen": 1,
+        "max_holes_seen": 11,
+        "one_hole_states": 39753,
+        "max_eject": 3,
+        "wall_seconds": 360.0007,
+        "cpu_seconds": 339.0781,
+        "peak_working_set_bytes": 22069248,
+        "utc": "2026-12-08T06:25:45.5474466Z"
+      },
+      "independent_check": {
+        "valid": false,
+        "n": 82,
+        "k": 8,
+        "sizes": [
+          11,
+          10,
+          10,
+          11,
+          10,
+          11,
+          9,
+          10
+        ],
+        "pair_counts": [
+          66,
+          55,
+          55,
+          66,
+          55,
+          66,
+          45,
+          55
+        ],
+        "issues": [],
+        "collision_count": 1,
+        "collisions": [
+          {
+            "group": 8,
+            "sum": 102,
+            "pairs": [
+              [
+                20,
+                82
+              ],
+              [
+                42,
+                60
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

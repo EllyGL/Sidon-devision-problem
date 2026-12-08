@@ -1,0 +1,26 @@
+N=82: 8214 Sidon 11-sets (67.8s)
+families of 4 disjoint 11-sets: 516227; of 5: 10
+after ends filter + reflection: 245421 families
+  500/245421 families, nodes=11528, 96s
+  1000/245421 families, nodes=25712, 119s
+  1500/245421 families, nodes=44082, 143s
+  2000/245421 families, nodes=67810, 169s
+  2500/245421 families, nodes=86996, 194s
+  3000/245421 families, nodes=100090, 215s
+  3500/245421 families, nodes=120824, 240s
+  4000/245421 families, nodes=153110, 268s
+  4500/245421 families, nodes=167826, 292s
+  5000/245421 families, nodes=193856, 319s
+  5500/245421 families, nodes=219654, 345s
+  6000/245421 families, nodes=243840, 371s
+  6500/245421 families, nodes=260142, 394s
+  7000/245421 families, nodes=277652, 417s
+  7500/245421 families, nodes=301314, 442s
+  8000/245421 families, nodes=317568, 465s
+  8500/245421 families, nodes=332374, 487s
+  9000/245421 families, nodes=347116, 509s
+  9500/245421 families, nodes=364368, 534s
+  10000/245421 families, nodes=379270, 559s
+  10500/245421 families, nodes=391454, 582s
+  11000/245421 families, nodes=411886, 607s
+  11500/245421 families, nodes=428976, 630s

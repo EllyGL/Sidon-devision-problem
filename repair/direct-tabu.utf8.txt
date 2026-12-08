@@ -1,0 +1,5 @@
+reflect_81_or_seed=False
+version=sr-repair-1.0 mode=tabu target=82 k=8 seed=820081 step_cap=2147483000 wall_cap_s=360 input=..\sources\paper81.json output_prefix=direct-tabu clr=4.0.30319.42000 os=Microsoft Windows NT 6.2.9200.0 is64=True utc=2026-12-08T06:19:45.4930536Z
+improvement step=0 collision_pairs=2 old_hamming=0 seconds=0.006
+single_append_scores=4,3,3,4,3,4,3,2
+end mode=tabu steps=19617024 best_collision_pairs=2 best_at=0 best_old_hamming=0 max_old_hamming=80 changed_distinct_old=81/81 evaluations=3768147502 committed_point_changes=22577707 single_moves=16969063 double_moves=2647961 kick_changes=312722 restarts=89565 min_holes_seen=-1 max_holes_seen=0 one_hole_states=0 max_eject=0 wall_seconds=360.0043 cpu_seconds=338.7344 peak_working_set_bytes=17137664 utc=2026-12-08T06:25:45.4974752Z

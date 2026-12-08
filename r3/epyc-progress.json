@@ -1,0 +1,13 @@
+{
+  "unix_time": 1796719143.4574547,
+  "t3_reported_rows": 6769011,
+  "t3_complete_footers": 64,
+  "t3_candidate_shards": [],
+  "t3_total": 6769011,
+  "t2_exhausted_unique": 117409,
+  "t2_budget_records": 0,
+  "t2_candidate_ids": [],
+  "t2_total": 1142922,
+  "t2_closed_chunks": 146,
+  "t2_started_unclosed_chunks": 16
+}

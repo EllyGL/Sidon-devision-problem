@@ -1,0 +1,4 @@
+manifest_sha256=f7193446741694357b98708b4340f004cdbe05ccedb856ca9d1daa45785acaae output=three-3-new-witness.json seconds=140.000000 work_limit=6000000000 cover_node_limit=1800000 row_limit=1800000 clr=4.0.30319.42000
+case=f80bbe5510f555e90a7526850a21fbda051a22deda70826498967785c197a907 free=49 fixed=3 status=cover_limit rows=10:19192 enum_nodes=16463913 cover_nodes=1800000 enum_s=1.223793 cover_s=4.728617 wall_s=5.987657 work=20083124
+case=001f9550d054bfd7f4a75e3e4f5ce6936b0b1033eb548589ceb21ddb85fe1e3a free=49 fixed=3 status=cover_limit rows=10:20655 enum_nodes=15956172 cover_nodes=1800000 enum_s=1.167083 cover_s=5.110187 wall_s=12.265016 work=39659969
+result=manifest_done tried=2 exhausted=0 capped=2 wall_s=12.265151 cpu_s=11.968750 peak_bytes=26497024 work=39659969

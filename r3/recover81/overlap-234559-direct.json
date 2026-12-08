@@ -1,0 +1,86 @@
+{
+  "generator_s": 4.58241420000013,
+  "labels": 8,
+  "rows": [
+    9878,
+    8080,
+    11373,
+    38891,
+    17916,
+    22549,
+    93924,
+    138663
+  ],
+  "python": "3.11.7 | packaged by Anaconda, Inc. | (main, Dec 15 2023, 18:05:47) [MSC v.1916 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "command": [
+    "C:\\ProgramData\\anaconda3\\python.exe",
+    "sidon82/r2/overlap/rare.py",
+    "--seed-file",
+    "sidon82/r3/recover81/case234559.json",
+    "--radius",
+    "4",
+    "--seconds-per-type",
+    "60",
+    "--cap-per-type",
+    "500000",
+    "--out",
+    "sidon82/r3/recover81/overlap-234559-direct.json"
+  ],
+  "cases": [
+    {
+      "status": "exhausted",
+      "pattern": [
+        11,
+        11,
+        11,
+        11,
+        10,
+        10,
+        9,
+        9
+      ],
+      "nodes": 41,
+      "large_families_visited": 0,
+      "solution": null,
+      "wall_s": 0.06104830000003858
+    },
+    {
+      "status": "exhausted",
+      "pattern": [
+        11,
+        11,
+        11,
+        10,
+        10,
+        10,
+        10,
+        9
+      ],
+      "nodes": 589,
+      "large_families_visited": 3,
+      "solution": null,
+      "wall_s": 0.18524819999947795
+    },
+    {
+      "status": "exhausted",
+      "pattern": [
+        11,
+        11,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "nodes": 9472,
+      "large_families_visited": 30,
+      "solution": null,
+      "wall_s": 0.5801817999999912
+    }
+  ],
+  "peak_MiB": 46.92578125,
+  "wall_s": 5.5127111000001605,
+  "cpu_s": 5.4375
+}

@@ -1,0 +1,16 @@
+{
+  "valid": true,
+  "n": 7,
+  "k": 2,
+  "sizes": [
+    3,
+    4
+  ],
+  "pair_counts": [
+    6,
+    10
+  ],
+  "issues": [],
+  "collision_count": 0,
+  "collisions": []
+}

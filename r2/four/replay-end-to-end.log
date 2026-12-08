@@ -1,0 +1,139 @@
+﻿> C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe /nologo /optimize+ /platform:x64 Gen.cs
+> C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe /nologo /optimize+ /platform:x64 Quad.cs
+> C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe /nologo /optimize+ /platform:x64 Search.cs
+> C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe /nologo /optimize+ /platform:x64 IndGen.cs
+> C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe /nologo /optimize+ /platform:x64 IndCheck.cs
+> C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe /nologo /optimize+ /platform:x64 Compare.cs
+> E:\Project elly\sidon82\r2\four\Gen.exe 7 3 toy.bin
+n=7 k=3 rulers=26 nodes=18 seconds=0.002
+> E:\Project elly\sidon82\r2\four\IndGen.exe 7 3 itoy.bin
+independent fixed endpoints n=7 k=3 count=26 seconds=0.001
+> E:\Project elly\sidon82\r2\four\Compare.exe toy.bin itoy.bin
+catalog_match size=26 sorted_sha256=fa6b85c723c19b68d958eb4f0a05065624af27d04a60fb2531681122c5e670f2 seconds=0.010
+> E:\Project elly\sidon82\r2\four\Search.exe test
+> C:\Users\itgadmin\AppData\Local\Programs\Python\Python39\python.exe testsplit.py
+20 random 18-point 9+9 decisions agree with brute-force equal-sum supports
+> E:\Project elly\sidon82\r2\four\Gen.exe 81 11 r81.bin
+n=81 k=11 rulers=4030 nodes=88445953 seconds=4.356
+> E:\Project elly\sidon82\r2\four\Quad.exe 81 0 r81.bin q81.bin
+n=81 all=12918 qualifying=12918 canonical=6483
+> E:\Project elly\sidon82\r2\four\Gen.exe 82 11 r82.bin
+n=82 k=11 rulers=8214 nodes=107341077 seconds=5.188
+> E:\Project elly\sidon82\r2\four\Gen.exe 82 10 ten82.bin
+n=82 k=10 rulers=17249580 nodes=205374559 seconds=10.030
+> E:\Project elly\sidon82\r2\four\Quad.exe 82 0 r82.bin all82.bin
+n=82 all=516227 qualifying=516227 canonical=258227
+> E:\Project elly\sidon82\r2\four\Search.exe 0 258227 1740 all82.bin full
+indexed 162013 bins in 1.50s
+at=5000 seconds=1.62 pairs=1441
+at=10000 seconds=1.73 pairs=3367
+at=15000 seconds=1.85 pairs=6047
+at=20000 seconds=1.99 pairs=10481
+at=25000 seconds=2.21 pairs=17366
+at=30000 seconds=2.50 pairs=27700
+at=35000 seconds=2.64 pairs=32402
+at=40000 seconds=2.82 pairs=36861
+at=45000 seconds=2.97 pairs=40296
+at=50000 seconds=3.15 pairs=45370
+at=55000 seconds=3.29 pairs=48256
+at=60000 seconds=3.41 pairs=49724
+at=65000 seconds=3.55 pairs=52017
+at=70000 seconds=3.69 pairs=55009
+at=75000 seconds=3.82 pairs=57207
+at=80000 seconds=3.92 pairs=58693
+at=85000 seconds=4.12 pairs=62238
+at=90000 seconds=4.26 pairs=65307
+at=95000 seconds=4.36 pairs=66412
+at=100000 seconds=4.46 pairs=68086
+at=105000 seconds=4.60 pairs=69661
+at=110000 seconds=4.71 pairs=70904
+at=115000 seconds=4.89 pairs=75508
+at=120000 seconds=5.06 pairs=80001
+at=125000 seconds=5.16 pairs=81351
+at=130000 seconds=5.26 pairs=82406
+at=135000 seconds=5.38 pairs=84321
+at=140000 seconds=5.48 pairs=85665
+at=145000 seconds=5.59 pairs=87358
+at=150000 seconds=5.77 pairs=91718
+at=155000 seconds=5.97 pairs=97409
+at=160000 seconds=6.32 pairs=112135
+at=165000 seconds=6.77 pairs=127561
+at=170000 seconds=7.27 pairs=147102
+at=175000 seconds=7.73 pairs=161700
+at=180000 seconds=7.92 pairs=166896
+at=185000 seconds=8.08 pairs=170158
+at=190000 seconds=8.23 pairs=173232
+at=195000 seconds=8.39 pairs=176349
+at=200000 seconds=8.55 pairs=179238
+at=205000 seconds=8.73 pairs=182262
+at=210000 seconds=8.88 pairs=185162
+at=215000 seconds=9.05 pairs=187611
+at=220000 seconds=9.24 pairs=192180
+at=225000 seconds=9.46 pairs=198425
+at=230000 seconds=9.62 pairs=201008
+at=235000 seconds=9.76 pairs=202900
+at=240000 seconds=9.93 pairs=206090
+at=245000 seconds=10.21 pairs=214527
+at=250000 seconds=10.45 pairs=223008
+at=255000 seconds=10.66 pairs=228171
+COMPLETE [0,258227) inspected=393244808 ten=7537732 pairs=238298 split=104865 hits=0 seconds=10.913
+> E:\Project elly\sidon82\r2\four\IndGen.exe 82 11 ind11.bin
+independent fixed endpoints n=82 k=11 count=8214 seconds=11.335
+> E:\Project elly\sidon82\r2\four\IndGen.exe 82 10 ind10.bin
+independent fixed endpoints n=82 k=10 count=17249580 seconds=23.804
+> E:\Project elly\sidon82\r2\four\Compare.exe r82.bin ind11.bin
+catalog_match size=8214 sorted_sha256=39f2d846bbd8a417b4398e2c26089140708866dbe2b56db684ffe90ae261c782 seconds=0.013
+> E:\Project elly\sidon82\r2\four\Compare.exe ten82.bin ind10.bin
+catalog_match size=17249580 sorted_sha256=0e4596045b9acc2d8b4e766710761cbb85b62bda1dfd9ea9f5d1353420012bcc seconds=8.955
+> E:\Project elly\sidon82\r2\four\IndCheck.exe 0 8214 ind.resid
+index ready seconds=1.3816287
+at=1000 four=516227 five=10 seconds=19.62
+at=2000 four=516227 five=10 seconds=19.88
+at=3000 four=516227 five=10 seconds=19.88
+at=4000 four=516227 five=10 seconds=19.89
+at=5000 four=516227 five=10 seconds=19.89
+at=6000 four=516227 five=10 seconds=19.89
+at=7000 four=516227 five=10 seconds=19.89
+at=8000 four=516227 five=10 seconds=19.89
+large=4 unions=516227
+large=4 ten=2 exact_calls=475748 hits=0
+large=5 unions=10
+large=5 ten=0 exact_calls=10 hits=0
+large=6 unions=0
+large=7 unions=0
+COMPLETE [0,8214) compatible4=15070216 pairs4=475748 seconds=19.887
+> C:\Users\itgadmin\AppData\Local\Programs\Python\Python39\python.exe evidence.py
+{
+  "canonical_quads": 258227,
+  "self_mirror_quads": 227,
+  "canonical_pairs": 238298,
+  "all_pairs": 475748,
+  "distinct_18_residuals": 475520,
+  "primary_distinct": 238191,
+  "exact_multisets_match": true,
+  "archives": {
+    "quads82": {
+      "bytes": 4131632,
+      "sha256_raw": "aa421d4db3f16f8f8d0ac12bde599310b89be72eebeb2aea72cf13690094136d",
+      "gzip_bytes": 1197357
+    },
+    "ledger82": {
+      "bytes": 3098724,
+      "sha256_raw": "e7a7397c5f45671b97c70155b7b7696c54905257b32be97732e49d2bab474621",
+      "gzip_bytes": 434709
+    },
+    "residuals82": {
+      "bytes": 5706240,
+      "sha256_raw": "d7a21c254ce79aa4846012ecfeef4e1ff4139217306aac1a0cde960ab1b3494f",
+      "gzip_bytes": 2800355
+    },
+    "rulers82": {
+      "bytes": 98568,
+      "sha256_raw": "370fd3c479e8c335b486e4b8d6c6ec075549cf1a6e3f3c0ee5b5b7d17f699ad3",
+      "gzip_bytes": 47775
+    }
+  }
+}
+> C:\Users\itgadmin\AppData\Local\Programs\Python\Python39\python.exe verify_residuals.py --stride 1
+archives, rulers, ledger, quads OK; independent third sum checker: 475520/475520 residuals, 0 completions; positive control OK
+full replay completed in 277.6s

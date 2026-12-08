@@ -1,0 +1,7 @@
+﻿manifest_sha256=2cd0076510d1532b6be508b635b2a0f44511d3baa0c9d12e063c825df1d340fa output=witness2.json seconds=60.000000 work_limit=400000000 cover_node_limit=15000 row_limit=1400000 clr=4.0.30319.42000
+case=t2-1204-7097 free=60 fixed=2 status=cover_limit rows=10:98477 enum_nodes=77327029 cover_nodes=15000 enum_s=6.209321 cover_s=1.074926 wall_s=7.303876 work=77455507
+case=t2-2054-5709 free=60 fixed=2 status=cover_limit rows=10:152965 enum_nodes=87208744 cover_nodes=15000 enum_s=6.911159 cover_s=1.064181 wall_s=15.279304 work=164847217
+case=t2-393-5363 free=60 fixed=2 status=cover_limit rows=10:140870 enum_nodes=81498452 cover_nodes=15000 enum_s=6.568537 cover_s=1.254679 wall_s=23.102577 work=246516540
+case=t2-870-1076 free=60 fixed=2 status=cover_limit rows=10:94890 enum_nodes=81799453 cover_nodes=15000 enum_s=6.340274 cover_s=0.930439 wall_s=30.373352 work=328440884
+case=t2-1488-5631 free=60 fixed=2 status=work_limit rows=10:151993 enum_nodes=71559116 cover_nodes=0 enum_s=5.815020 cover_s=0.000000 wall_s=36.188431 work=400000001
+result=budget tried=5 exhausted=0 capped=5 wall_s=36.188523 cpu_s=35.375000 peak_bytes=57880576 work=400000001

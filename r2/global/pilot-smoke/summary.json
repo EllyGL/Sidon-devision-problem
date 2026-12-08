@@ -1,0 +1,80 @@
+{
+  "type": 3,
+  "workers_requested": 2,
+  "workers_used": 2,
+  "authorized_ram_mib": 4096,
+  "effective_ram_mib": 4096,
+  "wall_limit_s": 45,
+  "args": [
+    "r2/global/pilot.py",
+    "--workers",
+    "2",
+    "--ram-mib",
+    "4096",
+    "--seconds",
+    "45",
+    "--samples",
+    "2",
+    "--nodes",
+    "10000",
+    "--out",
+    "r2/global/pilot-smoke"
+  ],
+  "jobs": [
+    {
+      "shard": 1,
+      "status": "read_per_case_ledger",
+      "commands": [
+        [
+          "E:\\Project elly\\sidon82\\r2\\global\\Atlas.exe",
+          "82",
+          "E:\\Project elly\\sidon82\\r2\\four\\r82.bin",
+          "3",
+          "1024",
+          "1",
+          "2",
+          "826209",
+          "E:\\Project elly\\sidon82\\r2\\global\\pilot-smoke\\1\\cases.tsv"
+        ],
+        [
+          "E:\\Project elly\\sidon82\\r2\\global\\Batch.exe",
+          "82",
+          "E:\\Project elly\\sidon82\\r2\\four\\ten82.bin",
+          "E:\\Project elly\\sidon82\\r2\\global\\pilot-smoke\\1\\cases.tsv",
+          "E:\\Project elly\\sidon82\\r2\\global\\pilot-smoke\\1\\results.tsv",
+          "E:\\Project elly\\sidon82\\r2\\global\\pilot-smoke\\1\\witness.json",
+          "41",
+          "10000"
+        ]
+      ]
+    },
+    {
+      "shard": 0,
+      "status": "read_per_case_ledger",
+      "commands": [
+        [
+          "E:\\Project elly\\sidon82\\r2\\global\\Atlas.exe",
+          "82",
+          "E:\\Project elly\\sidon82\\r2\\four\\r82.bin",
+          "3",
+          "1024",
+          "0",
+          "2",
+          "826209",
+          "E:\\Project elly\\sidon82\\r2\\global\\pilot-smoke\\0\\cases.tsv"
+        ],
+        [
+          "E:\\Project elly\\sidon82\\r2\\global\\Batch.exe",
+          "82",
+          "E:\\Project elly\\sidon82\\r2\\four\\ten82.bin",
+          "E:\\Project elly\\sidon82\\r2\\global\\pilot-smoke\\0\\cases.tsv",
+          "E:\\Project elly\\sidon82\\r2\\global\\pilot-smoke\\0\\results.tsv",
+          "E:\\Project elly\\sidon82\\r2\\global\\pilot-smoke\\0\\witness.json",
+          "41",
+          "10000"
+        ]
+      ]
+    }
+  ],
+  "wall_s": 3.92200000000048
+}

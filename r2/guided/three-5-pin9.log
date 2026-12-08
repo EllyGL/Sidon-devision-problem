@@ -1,0 +1,20 @@
+manifest_sha256=3dd720d4209e5682d15deb5e5e1e788e100dd95ea963c9b05e6675de17d21613 output=three-5-pin9-witness.json seconds=65.000000 work_limit=1000000000 cover_node_limit=150000 row_limit=1200000 clr=4.0.30319.42000
+case=3b84b85ba1d17b179e873ab6f60df097ec3a853a2976e6ade70e7402cbd55e7e free=30 fixed=5 status=exhausted rows=10:55 enum_nodes=293036 cover_nodes=6 enum_s=0.020803 cover_s=0.006334 wall_s=0.045912 work=293102
+case=0c83aa81bcf8fdc801afb1e1dc57b216a900c6ef685b781465fd5d02cd5b6897 free=30 fixed=5 status=exhausted rows=10:157 enum_nodes=270506 cover_nodes=17 enum_s=0.016375 cover_s=0.000234 wall_s=0.062603 work=563798
+case=51827118525c237500c52c1ad6fd91d2c9f3ff5a3d6f9ddd1263898c0314d8a8 free=29 fixed=5 status=exhausted rows=9:1771,10:24 enum_nodes=260089 cover_nodes=24 enum_s=0.015829 cover_s=0.000588 wall_s=0.079088 work=825737
+case=005f3a916df8991f448b36dfcb678eaba8faa78a857428d48eb6e5e47ac5ad2c free=29 fixed=5 status=exhausted rows=9:1771,10:13 enum_nodes=268422 cover_nodes=13 enum_s=0.015330 cover_s=0.000150 wall_s=0.094615 work=1095968
+case=d0a1b635e07ae0d3823bf6d226485b5078bac35625a5ca5f49135d51a5171b37 free=30 fixed=5 status=exhausted rows=10:172 enum_nodes=318018 cover_nodes=14 enum_s=0.018612 cover_s=0.000022 wall_s=0.113289 work=1414185
+case=6515503b37a84d2da2379fd299dc4797ddae881d75a2db65f8eee81d61827d4b free=29 fixed=5 status=exhausted rows=9:2414,10:18 enum_nodes=280578 cover_nodes=15 enum_s=0.015845 cover_s=0.000206 wall_s=0.129391 work=1697256
+case=5f49f27dbbe0e4c8df1cbaa231eae055039eac1483601f100302f00395fc778c free=30 fixed=5 status=exhausted rows=10:93 enum_nodes=277934 cover_nodes=6 enum_s=0.017660 cover_s=0.000013 wall_s=0.147111 work=1975294
+case=3cf659184b43dc9b35fa2dd35c42ae9c4df3786611273253e4216fc6a5fb933c free=30 fixed=5 status=exhausted rows=10:136 enum_nodes=295113 cover_nodes=6 enum_s=0.017159 cover_s=0.000017 wall_s=0.164327 work=2270554
+case=2489db11b349df5a0638d751cac3ea86aac251221d46da82006ec42eaf9186bb free=30 fixed=5 status=exhausted rows=10:39 enum_nodes=283928 cover_nodes=3 enum_s=0.015851 cover_s=0.000009 wall_s=0.180225 work=2554526
+case=0bffe1e7adfc1e50a5bfd4a7646759dbc518fc7f7b5782d0df27dac8688a139c free=30 fixed=5 status=exhausted rows=10:129 enum_nodes=321016 cover_nodes=16 enum_s=0.016847 cover_s=0.000015 wall_s=0.197119 work=2875702
+case=3ae0355b79bc60cba3928c83be793a0b03ce998b810f3c86fa54c066b83e82c6 free=30 fixed=5 status=exhausted rows=10:212 enum_nodes=272448 cover_nodes=21 enum_s=0.014670 cover_s=0.000025 wall_s=0.211874 work=3148403
+case=b04dc6af1526c1583e22ad70f4ce93b502ae8a62b16b259ae48bfa857c412db3 free=30 fixed=5 status=exhausted rows=10:90 enum_nodes=323859 cover_nodes=9 enum_s=0.017955 cover_s=0.000017 wall_s=0.229898 work=3472369
+case=ace934aa9826eae1ed27a8e4b4ef5bbeb5cf53171a30f97ea2a7eab9bca3c1ec free=29 fixed=5 status=exhausted rows=9:2414,10:34 enum_nodes=289169 cover_nodes=31 enum_s=0.016655 cover_s=0.000216 wall_s=0.246818 work=3764054
+case=15bfe977d6938ef9722c1a3df2b70bb6124a16888f541f905fbe80ed31a2d0a6 free=30 fixed=5 status=exhausted rows=10:20 enum_nodes=287043 cover_nodes=1 enum_s=0.016706 cover_s=0.000006 wall_s=0.263585 work=4051118
+case=3a5e8dfdeca6ca3a77cafb3f89fa0b286431bc6d796746ae5fa0666e4ac84090 free=30 fixed=5 status=exhausted rows=10:227 enum_nodes=329606 cover_nodes=21 enum_s=0.017672 cover_s=0.000028 wall_s=0.281338 work=4380992
+case=d41893eb7586486f47df4e65c3dae3b19782a7100f969fe6c24df0652676c598 free=30 fixed=5 status=exhausted rows=10:134 enum_nodes=289997 cover_nodes=15 enum_s=0.016884 cover_s=0.000020 wall_s=0.298312 work=4671152
+case=e42d53a5c9afdececa381dd2838733a009e231ccae6e0801c061535be49290ff free=29 fixed=5 status=exhausted rows=9:3244,10:45 enum_nodes=288763 cover_nodes=28 enum_s=0.016316 cover_s=0.000290 wall_s=0.315009 work=4963273
+case=44d011a828ca7a680ce02b4b781cb38fca092a83fc66aae450e8f5a130617046 free=29 fixed=5 status=exhausted rows=9:3244,10:89 enum_nodes=274662 cover_nodes=72 enum_s=0.016453 cover_s=0.000338 wall_s=0.331853 work=5241422
+result=manifest_done tried=18 exhausted=18 capped=0 wall_s=0.331979 cpu_s=0.359375 peak_bytes=20074496 work=5241422

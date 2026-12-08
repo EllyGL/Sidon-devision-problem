@@ -1,0 +1,9 @@
+canonical=621365 positive_case=80734
+progress next=80005 cases=5000 seconds=63.8369
+progress next=160005 cases=10000 seconds=110.095
+progress next=240005 cases=15000 seconds=145.881
+progress next=320005 cases=20000 seconds=178.107
+progress next=400005 cases=25000 seconds=200.925
+progress next=480005 cases=30000 seconds=226.429
+progress next=560005 cases=35000 seconds=239.615
+complete start=5 stop=621365 step=16 cases=38835 tens=86408556 pairs=1582937480 triples=51263821 hits=0 seconds=247.039

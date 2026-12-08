@@ -1,0 +1,87 @@
+{
+  "nodes": 120001,
+  "detail": {
+    "11,11,10,10,10,10,10,10": {
+      "nodes": 997,
+      "status": "exhausted"
+    },
+    "11,11,11,10,10,10,10,9": {
+      "nodes": 119004,
+      "status": "budget"
+    }
+  },
+  "solution": null,
+  "solve_s": 2.9619007000001147,
+  "rows_by_size": [
+    {
+      "9": 532,
+      "10": 87,
+      "11": 1
+    },
+    {
+      "9": 2160,
+      "10": 242,
+      "11": 0
+    },
+    {
+      "9": 1697,
+      "10": 120,
+      "11": 0
+    },
+    {
+      "9": 687,
+      "10": 150,
+      "11": 1
+    },
+    {
+      "9": 1658,
+      "10": 121,
+      "11": 1
+    },
+    {
+      "9": 613,
+      "10": 94,
+      "11": 1
+    },
+    {
+      "9": 4718,
+      "10": 180,
+      "11": 0
+    },
+    {
+      "9": 4229,
+      "10": 173,
+      "11": 0
+    }
+  ],
+  "row_digest": [
+    "20a5196a01ab3f2324664ce89de9afd521ebe7a41c918d1f14804aa57b95319d",
+    "0a2ad67cdb64f657d481519d0ea52e1d72d5d42bfb27a40e75794666edb4351c",
+    "961c7fa28393ececd22345a22b5721f737d0c8ec473c31e14ec89012836504bb",
+    "527a5ebc0da55ae4939ca56da745083f763afcaf9216114609155bc52268bd90",
+    "89a8ece2040d686b415946a07df37746980ba76761eece6f93646c1d269c62f3",
+    "ff5a66b346f8b4be144c4120f119ccb4e3b8d4f87fb9733935a7ae46df4084b0",
+    "e690bcadf55624e1e3e8df2fdaa6dc66a92549e61cae6cf28761f037e523b2c1",
+    "f4b6707caa6c0f3d7fa3b373aec656bec96bc1d82ad73ab8a7e98be0295b5ed6"
+  ],
+  "generate_s": 0.25681019999956334,
+  "wall_s": 3.3033348999997543,
+  "cpu_s": 3.234375,
+  "peak_MiB": 24.4609375,
+  "python": "3.11.7 | packaged by Anaconda, Inc. | (main, Dec 15 2023, 18:05:47) [MSC v.1916 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "command": [
+    "C:\\ProgramData\\anaconda3\\python.exe",
+    "r2/overlap/overlap.py",
+    "--radius",
+    "3",
+    "--seconds",
+    "150",
+    "--node-limit",
+    "120000",
+    "--out",
+    "r2/overlap/log/direct-3.json"
+  ],
+  "source_sha256": "6caac44ec26f8928faacb827f7c92324d93ec1e8b778575328c7edfd5dfaa150",
+  "seed_sha256": "00a1673e1c111189083f6da2dd0e3aaec419458bd2e763fda937afcd60dfbfdd"
+}

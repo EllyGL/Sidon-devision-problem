@@ -1,0 +1,26 @@
+{
+  "verified_restricted_exclusion": true,
+  "n": 82,
+  "k": 8,
+  "radius_per_original_class": 4,
+  "reflected": false,
+  "types_n11": [
+    2,
+    3,
+    4
+  ],
+  "size_label_assignments": 728,
+  "empty_catalog": 0,
+  "exhausted": 728,
+  "row_sha256_in_class_order": [
+    "b81e0f665a45c3b72a6b831168bf016e992cd0cd224dcd8c96190c33102fca9c",
+    "d9dcebdf373ec6e66eb038c2355668bb80514dd6b6ae61948567d2f795763f05",
+    "c275f621d369ad80d9e173de85a72571556b4de5f3903d0c1ff81543e9b26e5d",
+    "55dc61485b162ba3799ba9a978cb8df2f81635f93e1e1d901744646679907a17",
+    "a07769961b5b8bbe2a6bdea42ce0fd10b1f9d9006f2695df5490bf1578a349b6",
+    "bd54e789997e09bdb3743cc0972691ebfef8f6786a3eca0205f07e49aba2df7a",
+    "27e0fe08cae9da324f6e1b1b8231dae02a4bda694a7268afec7e2e8d3e061702",
+    "f578122f857c40fe14f8af740fc39f92630378cb4e20f41cc0192b89a87926a5"
+  ],
+  "wall_s": 18.720873600000232
+}

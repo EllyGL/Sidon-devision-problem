@@ -1,0 +1,92 @@
+{
+  "nodes": 1810,
+  "detail": {
+    "11,11,10,10,10,10,10,10": {
+      "nodes": 2,
+      "status": "exhausted"
+    },
+    "11,11,11,10,10,10,10,9": {
+      "nodes": 391,
+      "status": "exhausted"
+    },
+    "11,11,11,11,10,10,9,9": {
+      "nodes": 1417,
+      "status": "exhausted"
+    }
+  },
+  "solution": null,
+  "solve_s": 0.013373400000091351,
+  "rows_by_size": [
+    {
+      "9": 55,
+      "10": 16,
+      "11": 1
+    },
+    {
+      "9": 130,
+      "10": 30,
+      "11": 0
+    },
+    {
+      "9": 123,
+      "10": 8,
+      "11": 0
+    },
+    {
+      "9": 55,
+      "10": 25,
+      "11": 1
+    },
+    {
+      "9": 115,
+      "10": 9,
+      "11": 0
+    },
+    {
+      "9": 55,
+      "10": 25,
+      "11": 1
+    },
+    {
+      "9": 199,
+      "10": 5,
+      "11": 0
+    },
+    {
+      "9": 196,
+      "10": 7,
+      "11": 0
+    }
+  ],
+  "row_digest": [
+    "a34d2cb807fa35ed4b1af62f29614f3252ebb4fa0bf57b746180dc123a3e65c9",
+    "7018cd2ab6e45b3b2d86cf3c6f645dcece1394a525908200c1d18f2d79087b49",
+    "2bf9410423a657f070e8f60acbda93f3984fb8eb274d289880353863ef8baceb",
+    "6af8a78e54106bd5b4f068158e7b1e2135a7c9519089c30a91ec6d5d04e41e4f",
+    "f6c947ee5e3f3dd74e2839b308e12cae1578cc8bb3e40f7bc7deccaf9883bb9d",
+    "4406f764f22b45e4f2b0d7f3b25ebb3b2652612ad93774b3502cad907e6f44d9",
+    "266a847fd313722cef168a37776cdc3cb7e85e3e28698b85766013324ffb2c45",
+    "76e61ef22ea7961948ebc9a0c27542aa381a9374acb37ff908e166b0a1eeac6b"
+  ],
+  "generate_s": 0.025508199999421777,
+  "wall_s": 0.04458100000010745,
+  "cpu_s": 0.046875,
+  "peak_MiB": 18.77734375,
+  "python": "3.11.7 | packaged by Anaconda, Inc. | (main, Dec 15 2023, 18:05:47) [MSC v.1916 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "command": [
+    "C:\\ProgramData\\anaconda3\\python.exe",
+    "r2/overlap/overlap.py",
+    "--radius",
+    "2",
+    "--reflect",
+    "--seconds",
+    "150",
+    "--node-limit",
+    "120000",
+    "--out",
+    "r2/overlap/log/ref-2.json"
+  ],
+  "source_sha256": "6caac44ec26f8928faacb827f7c92324d93ec1e8b778575328c7edfd5dfaa150",
+  "seed_sha256": "00a1673e1c111189083f6da2dd0e3aaec419458bd2e763fda937afcd60dfbfdd"
+}

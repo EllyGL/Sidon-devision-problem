@@ -1,0 +1,10 @@
+﻿manifest_sha256=76f5adb6b76f20e2a0766a1d3f63a723c8db476cbb0c3b551c1c87d669e8313b output=witness3.json seconds=60.000000 work_limit=400000000 cover_node_limit=15000 row_limit=1400000 clr=4.0.30319.42000
+case=t3-3441-4337-6735 free=49 fixed=3 status=cover_limit rows=9:717478,10:4287 enum_nodes=15777865 cover_nodes=15000 enum_s=1.176865 cover_s=2.683470 wall_s=3.879830 work=16529631
+case=t3-3331-4428-5631 free=49 fixed=3 status=cover_limit rows=9:701207,10:3058 enum_nodes=15915284 cover_nodes=15000 enum_s=1.146745 cover_s=2.896457 wall_s=7.923120 work=33179181
+case=t3-2199-4867-7540 free=49 fixed=3 status=cover_limit rows=9:794464,10:5353 enum_nodes=16222976 cover_nodes=15000 enum_s=1.246259 cover_s=3.509822 wall_s=12.679264 work=50231975
+case=t3-2533-6556-7344 free=49 fixed=3 status=cover_limit rows=9:453545,10:6328 enum_nodes=17428510 cover_nodes=15000 enum_s=1.362108 cover_s=1.459586 wall_s=15.501024 work=68150359
+case=t3-2097-4359-6206 free=49 fixed=3 status=cover_limit rows=9:886675,10:6962 enum_nodes=16372206 cover_nodes=15000 enum_s=1.160647 cover_s=3.439426 wall_s=20.101158 work=85446203
+case=t3-756-4588-5603 free=49 fixed=3 status=cover_limit rows=9:836796,10:5128 enum_nodes=16728909 cover_nodes=15000 enum_s=1.294078 cover_s=3.028046 wall_s=24.423343 work=103047037
+case=t3-64-3013-7863 free=49 fixed=3 status=cover_limit rows=9:461030,10:1174 enum_nodes=14932967 cover_nodes=15000 enum_s=1.121632 cover_s=1.925575 wall_s=27.470630 work=118472209
+case=t3-2492-4878-5946 free=49 fixed=3 status=cover_limit rows=9:449387,10:6067 enum_nodes=17000035 cover_nodes=15000 enum_s=1.296808 cover_s=1.582854 wall_s=30.350401 work=135957699
+result=manifest_done tried=8 exhausted=0 capped=8 wall_s=30.350548 cpu_s=28.531250 peak_bytes=101478400 work=135957699

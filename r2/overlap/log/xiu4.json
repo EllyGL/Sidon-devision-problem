@@ -1,0 +1,224 @@
+{
+  "input": "Xiu, Fan & Liang arXiv:1405.4535, Table I, I=8",
+  "python": "3.11.7 | packaged by Anaconda, Inc. | (main, Dec 15 2023, 18:05:47) [MSC v.1916 64 bit (AMD64)]",
+  "command": [
+    "C:\\ProgramData\\anaconda3\\python.exe",
+    "r2/overlap/oldseed.py",
+    "--radius",
+    "4",
+    "--seconds-per-type",
+    "30",
+    "--cap-per-type",
+    "125000",
+    "--out",
+    "r2/overlap/log/xiu4.json"
+  ],
+  "platform": "Windows-10-10.0.19045-SP0",
+  "radius": 4,
+  "embeddings": [
+    {
+      "shift": 0,
+      "rows": [
+        14939,
+        15098,
+        36852,
+        48809,
+        50478,
+        26087,
+        16603,
+        52741
+      ],
+      "generator_s": 3.2357408000007126,
+      "cases": [
+        {
+          "status": "exhausted",
+          "pattern": [
+            11,
+            11,
+            11,
+            11,
+            10,
+            10,
+            9,
+            9
+          ],
+          "nodes": 23,
+          "large_families_visited": 0,
+          "solution": null,
+          "wall_s": 0.04500999999982014
+        },
+        {
+          "status": "exhausted",
+          "pattern": [
+            11,
+            11,
+            11,
+            10,
+            10,
+            10,
+            10,
+            9
+          ],
+          "nodes": 26,
+          "large_families_visited": 0,
+          "solution": null,
+          "wall_s": 0.046972699999969336
+        },
+        {
+          "status": "exhausted",
+          "pattern": [
+            11,
+            11,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "nodes": 105,
+          "large_families_visited": 14,
+          "solution": null,
+          "wall_s": 0.06068260000029113
+        }
+      ]
+    },
+    {
+      "shift": 2,
+      "rows": [
+        19906,
+        12761,
+        36880,
+        48916,
+        48976,
+        28397,
+        15536,
+        52524
+      ],
+      "generator_s": 3.136140200000227,
+      "cases": [
+        {
+          "status": "exhausted",
+          "pattern": [
+            11,
+            11,
+            11,
+            11,
+            10,
+            10,
+            9,
+            9
+          ],
+          "nodes": 8,
+          "large_families_visited": 0,
+          "solution": null,
+          "wall_s": 0.04600969999955851
+        },
+        {
+          "status": "exhausted",
+          "pattern": [
+            11,
+            11,
+            11,
+            10,
+            10,
+            10,
+            10,
+            9
+          ],
+          "nodes": 9,
+          "large_families_visited": 0,
+          "solution": null,
+          "wall_s": 0.046384999999645515
+        },
+        {
+          "status": "exhausted",
+          "pattern": [
+            11,
+            11,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "nodes": 18,
+          "large_families_visited": 2,
+          "solution": null,
+          "wall_s": 0.09402439999939816
+        }
+      ]
+    },
+    {
+      "shift": 1,
+      "rows": [
+        17241,
+        13359,
+        38901,
+        48714,
+        48484,
+        27496,
+        16737,
+        50208
+      ],
+      "generator_s": 3.1643229000001156,
+      "cases": [
+        {
+          "status": "exhausted",
+          "pattern": [
+            11,
+            11,
+            11,
+            11,
+            10,
+            10,
+            9,
+            9
+          ],
+          "nodes": 10,
+          "large_families_visited": 0,
+          "solution": null,
+          "wall_s": 0.04448619999948278
+        },
+        {
+          "status": "exhausted",
+          "pattern": [
+            11,
+            11,
+            11,
+            10,
+            10,
+            10,
+            10,
+            9
+          ],
+          "nodes": 13,
+          "large_families_visited": 0,
+          "solution": null,
+          "wall_s": 0.04528240000036021
+        },
+        {
+          "status": "exhausted",
+          "pattern": [
+            11,
+            11,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "nodes": 44,
+          "large_families_visited": 4,
+          "solution": null,
+          "wall_s": 0.049856999999974505
+        }
+      ]
+    }
+  ],
+  "cpu_s": 9.15625,
+  "wall_s": 10.062234900000476,
+  "peak_MiB": 61.6484375
+}

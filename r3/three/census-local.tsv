@@ -1,0 +1,4 @@
+# three-v1 endpoint=0 shard=2/10000000 mode=all
+ordinal	i	j	k	status	root_tens	key_quads	candidate_tails	seconds
+2	0	273	6134	exhausted	1178	287	0	0.0004392
+# COMPLETE seen=6769011 done=1 raw=13538022 elapsed_s=3.59385
