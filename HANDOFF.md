@@ -1,4 +1,10 @@
-# SR(8) 求值交接（2026-12-08 收尾）
+# SR(8) = 83（2026-12-12 全域验收）
+
+[证明](sr8-exact/RESULT-2026-12-12.md)与[复现说明](sr8-exact/REPLAY-83.md)记录了下界见证、H82 独立复证及 `[83]` 双核全域排除。H82 的 128 片独立原始账本覆盖 6,769,011 案，与主核一致。fast83 和 C83V1 各覆盖 52,371,452 案，后者的 128 片全部强制重演。全域回执、源码与原始账本见项目 [Release](https://github.com/EllyGL/Sidon-devision-problem/releases/tag/epyc-h20-checkpoint-20261208) 和 [总任务](https://github.com/EllyGL/Sidon-devision-problem/issues/9)。
+
+---
+
+# SR(8) 求值交接（2026-12-08 历史记录）
 
 > **本节由接手会话追加，下方原有 [82] 交接正文完整保留。**
 >
