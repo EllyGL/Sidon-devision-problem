@@ -16,7 +16,7 @@ g++ -O3 -std=c++17 -DNDEBUG s83.cpp -o s83
 
 ## fast83
 
-解开 `fast83-receipt.tgz` 和 `fast83-ledger.tgz` 至同一目录。`fast83/ledger` 包含 1,024 个余数的压缩逐案记录和全域审计结果。归档包含运行时的 Linux 二进制、编译记录与对照输出。与原件比较前，应校验源码和二进制的哈希。审计不会执行内核，可检查每块的序号、三尺编号、状态、SHA‑256 和全域覆盖。
+从 [Release](https://github.com/EllyGL/Sidon-devision-problem/releases/tag/epyc-h20-checkpoint-20261208) 下载 `fast83-receipt.tgz`、`fast83-ledger.tgz.parts.json` 及清单所列的账本分卷。将清单和分卷放入同一目录，运行 `python3 -B join-evidence.py fast83-ledger.tgz.parts.json` 核对每卷与整包的 SHA‑256 并还原账本。解开回执和账本至同一目录。`fast83/ledger` 包含 1,024 个余数的压缩逐案记录和全域审计结果。归档包含运行时的 Linux 二进制、编译记录与对照输出。审计会检查每块的序号、三尺编号、状态、SHA‑256 和全域覆盖。
 
 ```sh
 D=/absolute/path/to/target83/data
